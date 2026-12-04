@@ -1,0 +1,2 @@
+# Runtime dependency. Tests also need pytest.
+cryptography>=42

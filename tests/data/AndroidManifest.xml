@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The manifest of tiny.apk. Rebuild the APK with make-tiny-apk.sh. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.example.tiny" android:versionCode="7" android:versionName="1.0">
+    <application android:hasCode="false" />
+</manifest>
